@@ -1,0 +1,37 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LightController.Core", "src\LightController.Core\LightController.Core.csproj", "{8AB61D53-38EA-498F-902E-C499CE0B82C5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LightController.Wpf", "src\LightController.Wpf\LightController.Wpf.csproj", "{99AE9108-7F28-4DA2-A3DC-EC8857CCF811}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LightController.Simulator", "src\LightController.Simulator\LightController.Simulator.csproj", "{80CC1D4B-7EAF-40DD-AB24-7DDA80F89438}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LightController.Core.Tests", "tests\LightController.Core.Tests\LightController.Core.Tests.csproj", "{386475A4-B03E-4D5B-9332-1C13ED622BDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AB61D53-38EA-498F-902E-C499CE0B82C5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AB61D53-38EA-498F-902E-C499CE0B82C5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AB61D53-38EA-498F-902E-C499CE0B82C5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AB61D53-38EA-498F-902E-C499CE0B82C5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99AE9108-7F28-4DA2-A3DC-EC8857CCF811}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99AE9108-7F28-4DA2-A3DC-EC8857CCF811}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99AE9108-7F28-4DA2-A3DC-EC8857CCF811}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99AE9108-7F28-4DA2-A3DC-EC8857CCF811}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80CC1D4B-7EAF-40DD-AB24-7DDA80F89438}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80CC1D4B-7EAF-40DD-AB24-7DDA80F89438}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80CC1D4B-7EAF-40DD-AB24-7DDA80F89438}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80CC1D4B-7EAF-40DD-AB24-7DDA80F89438}.Release|Any CPU.Build.0 = Release|Any CPU
+		{386475A4-B03E-4D5B-9332-1C13ED622BDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{386475A4-B03E-4D5B-9332-1C13ED622BDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{386475A4-B03E-4D5B-9332-1C13ED622BDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{386475A4-B03E-4D5B-9332-1C13ED622BDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
+
